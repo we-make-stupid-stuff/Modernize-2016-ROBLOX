@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "name": "ToolboxPanel",
+  "vars": {
+    "panelBackground": "#F0F0F0",
+    "searchHeight": 22,
+    "borderColor": "#ABABAB",
+    "spacing": 4,
+    "bodyFont": { "family": "Segoe UI", "pixelSize": 12, "weight": 400, "italic": false, "bold": false }
+  },
+  "root": {
+    "type": "Panel",
+    "id": "toolboxPanel",
+    "properties": {
+      "background": "$panelBackground",
+      "boxLayout": { "orientation": "vertical", "spacing": "$spacing", "margins": [0, 0, 0, 0] }
+    },
+    "children": [
+      {
+        "type": "TextBox",
+        "id": "searchBox",
+        "properties": {
+          "text": "",
+          "placeholder": "Search",
+          "font": "$bodyFont",
+          "background": "#FFFFFF",
+          "foreground": "#000000",
+          "borderColor": "$borderColor",
+          "height": "$searchHeight",
+          "onTextChanged": "toolboxSearchChanged",
+          "layoutItem": { "align": "stretch" }
+        }
+      },
+      {
+        "type": "ListBox",
+        "id": "resultsList",
+        "properties": {
+          "font": "$bodyFont",
+          "background": "#FFFFFF",
+          "foreground": "#000000",
+          "borderColor": "$borderColor",
+          "items": [],
+          "value": -1,
+          "onSelectionChanged": "toolboxResultSelected",
+          "layoutItem": { "weight": 1, "align": "stretch" }
+        }
+      },
+      {
+        "type": "Label",
+        "id": "footerLabel",
+        "properties": {
+          "text": "Toolbox is not supported currently",
+          "font": "$bodyFont",
+          "foreground": "#000000",
+          "textAlign": "center",
+          "layoutItem": { "weight": 1, "align": "stretch" }
+        }
+      }
+    ]
+  }
+}

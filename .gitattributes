@@ -1,0 +1,25 @@
+# Line endings: LF for text sources (folder-architecture.md 4.2).
+* text=auto eol=lf
+*.cmake text eol=lf
+*.txt text eol=lf
+*.md text eol=lf
+*.cpp text eol=lf
+*.h text eol=lf
+*.json text eol=lf
+*.sui text eol=lf
+*.lua text eol=lf
+*.ps1 text eol=lf
+
+# Binary assets and generated packs.
+*.png binary
+*.jpg binary
+*.ico binary
+*.ttf binary
+*.otf binary
+*.wav binary
+*.mp3 binary
+*.bin binary
+*.pack binary
+
+*.dds binary
+

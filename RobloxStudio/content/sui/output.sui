@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "name": "OutputPanel",
+  "vars": {
+    "panelBackground": "#F0F0F0",
+    "borderColor": "#ABABAB",
+    "bodyFont": { "family": "Segoe UI", "pixelSize": 12, "weight": 400, "italic": false, "bold": false }
+  },
+  "root": {
+    "type": "Panel",
+    "id": "outputPanel",
+    "properties": {
+      "background": "$panelBackground",
+      "boxLayout": { "orientation": "vertical", "spacing": 0, "margins": [0, 0, 0, 0] }
+    },
+    "children": [
+      {
+        "type": "ListBox",
+        "id": "outputList",
+        "properties": {
+          "font": "$bodyFont",
+          "background": "#FFFFFF",
+          "foreground": "#000000",
+          "borderColor": "$borderColor",
+          "items": [],
+          "value": -1,
+          "layoutItem": { "weight": 1, "align": "stretch" }
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="RobloxPlayer" type="CMakeApplication" factoryName="Application">
+    <option name="TARGET_NAME" value="RobloxPlayer" />
+    <option name="PROFILE_NAME" value="clion-player-debug" />
+    <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/cmake-build-debug/RobloxPlayer/Debug" />
+    <option name="APP_OPTIONS" value="--show" />
+    <method v="2" />
+  </configuration>
+</component>

@@ -1,0 +1,168 @@
+{
+  "version": 3,
+  "cmakeMinimumRequired": {
+    "major": 3,
+    "minor": 24,
+    "patch": 0
+  },
+  "configurePresets": [
+    {
+      "name": "robloxstudio-msvc-x64-debug",
+      "displayName": "RobloxStudio (Visual Studio 17 2022, x64, Debug)",
+      "description": "RobloxStudio skeleton configure; binary dir under build/robloxstudio-msvc-x64-debug",
+      "generator": "Visual Studio 17 2022",
+      "architecture": {
+        "value": "x64",
+        "strategy": "set"
+      },
+      "binaryDir": "${sourceDir}/../build/robloxstudio-msvc-x64-debug",
+      "cacheVariables": {
+        "ROBLOX_RENDERER": "auto",
+        "ROBLOX_BUILD_TESTS": "OFF"
+      }
+    },
+    {
+      "name": "robloxplayer-msvc-x64-debug",
+      "displayName": "RobloxPlayer (Visual Studio 17 2022, x64, Debug)",
+      "description": "RobloxPlayer skeleton configure; binary dir under build/robloxplayer-msvc-x64-debug",
+      "generator": "Visual Studio 17 2022",
+      "architecture": {
+        "value": "x64",
+        "strategy": "set"
+      },
+      "binaryDir": "${sourceDir}/../build/robloxplayer-msvc-x64-debug",
+      "cacheVariables": {
+        "ROBLOX_RENDERER": "auto",
+        "ROBLOX_BUILD_TESTS": "OFF"
+      }
+    },
+    {
+      "name": "robloxstudio-msvc-win32-debug",
+      "displayName": "RobloxStudio (Visual Studio 16 2019, Win32, Debug) - Qt4.8.5 x86",
+      "description": "RobloxStudio Win32 tree: Qt4.8.5 painter libs are PE x86 (v142). binaryDir under build/robloxstudio-msvc-win32-debug",
+      "generator": "Visual Studio 16 2019",
+      "architecture": {
+        "value": "Win32",
+        "strategy": "set"
+      },
+      "binaryDir": "${sourceDir}/../build/robloxstudio-msvc-win32-debug",
+      "cacheVariables": {
+        "ROBLOX_RENDERER": "auto",
+        "ROBLOX_BUILD_TESTS": "OFF"
+      }
+    },
+    {
+      "name": "rccservice-msvc-x64-debug",
+      "displayName": "RCCService (Visual Studio 17 2022, x64, Debug)",
+      "description": "RCCService skeleton configure; binary dir under build/rccservice-msvc-x64-debug",
+      "generator": "Visual Studio 17 2022",
+      "architecture": {
+        "value": "x64",
+        "strategy": "set"
+      },
+      "binaryDir": "${sourceDir}/../build/rccservice-msvc-x64-debug",
+      "cacheVariables": {
+        "ROBLOX_RENDERER": "auto",
+        "ROBLOX_BUILD_TESTS": "OFF"
+      }
+    },
+    {
+      "name": "clion-player-debug",
+      "displayName": "CLion: RobloxPlayer (root superproject, VS2022 x64)",
+      "description": "CLion profile: root CMakeLists, Player only. Binary dir cmake-build-debug (CLion default).",
+      "generator": "Visual Studio 17 2022",
+      "architecture": {
+        "value": "x64",
+        "strategy": "set"
+      },
+      "binaryDir": "${sourceDir}/cmake-build-debug",
+      "cacheVariables": {
+        "ROBLOX_RENDERER": "auto",
+        "ROBLOX_BUILD_TESTS": "OFF",
+        "ROBLOX_BUILD_PLAYER": "ON",
+        "ROBLOX_BUILD_STUDIO": "OFF",
+        "ROBLOX_BUILD_RCC": "OFF"
+      }
+    },
+    {
+      "name": "clion-studio-win32-debug",
+      "displayName": "CLion: RobloxStudio (root superproject, VS2019 Win32/Qt4)",
+      "description": "CLion profile: root CMakeLists Win32 tree for Studio (Qt4.8.5 x86). Binary dir cmake-build-win32.",
+      "generator": "Visual Studio 16 2019",
+      "architecture": {
+        "value": "Win32",
+        "strategy": "set"
+      },
+      "binaryDir": "${sourceDir}/cmake-build-win32",
+      "cacheVariables": {
+        "ROBLOX_RENDERER": "auto",
+        "ROBLOX_BUILD_TESTS": "OFF",
+        "ROBLOX_BUILD_PLAYER": "OFF",
+        "ROBLOX_BUILD_STUDIO": "ON",
+        "ROBLOX_BUILD_RCC": "OFF"
+      }
+    },
+    {
+      "name": "clion-rcc-debug",
+      "displayName": "CLion: RCCService (root superproject, VS2022 x64)",
+      "description": "CLion profile: root CMakeLists, RCC only. Binary dir cmake-build-rcc.",
+      "generator": "Visual Studio 17 2022",
+      "architecture": {
+        "value": "x64",
+        "strategy": "set"
+      },
+      "binaryDir": "${sourceDir}/cmake-build-rcc",
+      "cacheVariables": {
+        "ROBLOX_RENDERER": "auto",
+        "ROBLOX_BUILD_TESTS": "OFF",
+        "ROBLOX_BUILD_PLAYER": "OFF",
+        "ROBLOX_BUILD_STUDIO": "OFF",
+        "ROBLOX_BUILD_RCC": "ON"
+      }
+    }
+  ],
+  "buildPresets": [
+    {
+      "name": "robloxstudio-msvc-x64-debug",
+      "displayName": "RobloxStudio (Debug)",
+      "configurePreset": "robloxstudio-msvc-x64-debug",
+      "configuration": "Debug"
+    },
+    {
+      "name": "robloxplayer-msvc-x64-debug",
+      "displayName": "RobloxPlayer (Debug)",
+      "configurePreset": "robloxplayer-msvc-x64-debug",
+      "configuration": "Debug"
+    },
+    {
+      "name": "robloxstudio-msvc-win32-debug",
+      "displayName": "RobloxStudio Win32 (Debug)",
+      "configurePreset": "robloxstudio-msvc-win32-debug",
+      "configuration": "Debug"
+    },
+    {
+      "name": "rccservice-msvc-x64-debug",
+      "displayName": "RCCService (Debug)",
+      "configurePreset": "rccservice-msvc-x64-debug",
+      "configuration": "Debug"
+    },
+    {
+      "name": "clion-player-debug",
+      "displayName": "CLion RobloxPlayer (Debug)",
+      "configurePreset": "clion-player-debug",
+      "configuration": "Debug"
+    },
+    {
+      "name": "clion-studio-win32-debug",
+      "displayName": "CLion RobloxStudio Win32 (Debug)",
+      "configurePreset": "clion-studio-win32-debug",
+      "configuration": "Debug"
+    },
+    {
+      "name": "clion-rcc-debug",
+      "displayName": "CLion RCCService (Debug)",
+      "configurePreset": "clion-rcc-debug",
+      "configuration": "Debug"
+    }
+  ]
+}

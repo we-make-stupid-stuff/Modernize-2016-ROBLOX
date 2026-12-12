@@ -1,0 +1,70 @@
+{
+  "shaders": [
+    {
+      "name": "cube_vs",
+      "entry": "main",
+      "stage": "vs",
+      "out": "cube_vs.spv"
+    },
+    {
+      "name": "cube_ps",
+      "entry": "main",
+      "stage": "ps",
+      "out": "cube_ps.spv"
+    },
+    {
+      "name": "scene_vs",
+      "entry": "main",
+      "stage": "vs",
+      "out": "scene_vs.spv"
+    },
+    {
+      "name": "scene_ps",
+      "entry": "main",
+      "stage": "ps",
+      "out": "scene_ps.spv"
+    },
+    {
+      "name": "sky_vs",
+      "entry": "main",
+      "stage": "vs",
+      "out": "sky_vs.spv"
+    },
+    {
+      "name": "sky_ps",
+      "entry": "main",
+      "stage": "ps",
+      "out": "sky_ps.spv"
+    },
+    {
+      "name": "scene_inst_vs",
+      "entry": "main",
+      "stage": "vs",
+      "out": "scene_inst_vs.spv"
+    },
+    {
+      "name": "scene_inst_ps",
+      "entry": "main",
+      "stage": "ps",
+      "out": "scene_inst_ps.spv"
+    },
+    {
+      "name": "shadow_vs",
+      "entry": "main",
+      "stage": "vs",
+      "out": "shadow_vs.spv"
+    },
+    {
+      "name": "shadow_inst_vs",
+      "entry": "main",
+      "stage": "vs",
+      "out": "shadow_inst_vs.spv"
+    },
+    {
+      "name": "shadow_ps",
+      "entry": "main",
+      "stage": "ps",
+      "out": "shadow_ps.spv"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+# ================================
+# 	ROBLOX ENGINE REWRITE
+#
+#	.clang-tidy - CLion clang-tidy: all checks OFF for this project.
+#
+#	TODOS: re-enable selectively per-module later if wanted.
+# ================================
+Checks: '-*'
+WarningsAsErrors: ''
+HeaderFilterRegex: '.*'
+FormatStyle: none

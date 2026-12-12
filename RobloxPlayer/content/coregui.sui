@@ -1,0 +1,155 @@
+{
+  "version": 1,
+  "name": "CoreGui",
+  "vars": {
+    "healthMax": 100,
+    "health": 100,
+    "slotBackground": "#404040",
+    "slotBorder": "#141414",
+    "healthBackground": "#262626",
+    "healthForeground": "#00B050",
+    "backpackBackground": "#D8D8D8",
+    "bodyFont": { "family": "Segoe UI", "pixelSize": 12, "weight": 700, "italic": false, "bold": true }
+  },
+  "root": {
+    "type": "Panel",
+    "id": "coreGuiRoot",
+    "properties": {
+      "boxLayout": { "orientation": "vertical", "spacing": 0, "margins": [0, 0, 0, 0] }
+    },
+    "children": [
+      {
+        "type": "Panel",
+        "id": "topBar",
+        "properties": {
+          "height": 44,
+          "layoutItem": { "align": "stretch" }
+        },
+        "children": [
+          {
+            "type": "Button",
+            "id": "backpackButton",
+            "properties": {
+              "text": "",
+              "background": "$backpackBackground",
+              "borderColor": "#606060",
+              "borderWidth": 1,
+              "anchor": { "left": 8, "top": 8, "right": 0, "bottom": 0 },
+              "width": 36,
+              "height": 36,
+              "onClick": "backpackClicked"
+            }
+          }
+        ]
+      },
+      {
+        "type": "Panel",
+        "id": "centerSpacer",
+        "properties": {
+          "layoutItem": { "weight": 1, "align": "stretch" }
+        }
+      },
+      {
+        "type": "Panel",
+        "id": "bottomBar",
+        "properties": {
+          "height": 68,
+          "boxLayout": { "orientation": "vertical", "spacing": 4, "margins": [0, 0, 0, 8] },
+          "layoutItem": { "align": "stretch" }
+        },
+        "children": [
+          {
+            "type": "Panel",
+            "id": "hotbar",
+            "properties": {
+              "width": 256,
+              "height": 40,
+              "boxLayout": { "orientation": "horizontal", "spacing": 4, "margins": [0, 0, 0, 0] },
+              "layoutItem": { "align": "center" }
+            },
+            "children": [
+              {
+                "type": "Panel",
+                "id": "slot1",
+                "properties": { "width": 48, "height": 40, "background": "$slotBackground", "borderColor": "$slotBorder", "borderWidth": 1 },
+                "children": [
+                  { "type": "Label", "id": "slot1Label", "properties": { "text": "1", "foreground": "#FFFFFF", "font": "$bodyFont", "anchor": { "left": 4, "top": 2, "right": 0, "bottom": 0 }, "width": 16, "height": 16 } }
+                ]
+              },
+              {
+                "type": "Panel",
+                "id": "slot2",
+                "properties": { "width": 48, "height": 40, "background": "$slotBackground", "borderColor": "$slotBorder", "borderWidth": 1 },
+                "children": [
+                  { "type": "Label", "id": "slot2Label", "properties": { "text": "2", "foreground": "#FFFFFF", "font": "$bodyFont", "anchor": { "left": 4, "top": 2, "right": 0, "bottom": 0 }, "width": 16, "height": 16 } }
+                ]
+              },
+              {
+                "type": "Panel",
+                "id": "slot3",
+                "properties": { "width": 48, "height": 40, "background": "$slotBackground", "borderColor": "$slotBorder", "borderWidth": 1 },
+                "children": [
+                  { "type": "Label", "id": "slot3Label", "properties": { "text": "3", "foreground": "#FFFFFF", "font": "$bodyFont", "anchor": { "left": 4, "top": 2, "right": 0, "bottom": 0 }, "width": 16, "height": 16 } }
+                ]
+              },
+              {
+                "type": "Panel",
+                "id": "slot4",
+                "properties": { "width": 48, "height": 40, "background": "$slotBackground", "borderColor": "$slotBorder", "borderWidth": 1 },
+                "children": [
+                  { "type": "Label", "id": "slot4Label", "properties": { "text": "4", "foreground": "#FFFFFF", "font": "$bodyFont", "anchor": { "left": 4, "top": 2, "right": 0, "bottom": 0 }, "width": 16, "height": 16 } }
+                ]
+              },
+              {
+                "type": "Panel",
+                "id": "slot5",
+                "properties": { "width": 48, "height": 40, "background": "$slotBackground", "borderColor": "$slotBorder", "borderWidth": 1 },
+                "children": [
+                  { "type": "Label", "id": "slot5Label", "properties": { "text": "5", "foreground": "#FFFFFF", "font": "$bodyFont", "anchor": { "left": 4, "top": 2, "right": 0, "bottom": 0 }, "width": 16, "height": 16 } }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "Panel",
+            "id": "healthRow",
+            "properties": {
+              "width": 238,
+              "height": 16,
+              "boxLayout": { "orientation": "horizontal", "spacing": 6, "margins": [0, 0, 0, 0] },
+              "layoutItem": { "align": "center" }
+            },
+            "children": [
+              {
+                "type": "ProgressBar",
+                "id": "healthBar",
+                "properties": {
+                  "width": 200,
+                  "height": 12,
+                  "value": "$health",
+                  "minimum": 0,
+                  "maximum": "$healthMax",
+                  "background": "$healthBackground",
+                  "foreground": "$healthForeground",
+                  "borderColor": "#000000",
+                  "borderWidth": 1
+                }
+              },
+              {
+                "type": "Label",
+                "id": "healthLabel",
+                "properties": {
+                  "text": "100",
+                  "foreground": "#FFFFFF",
+                  "font": "$bodyFont",
+                  "width": 32,
+                  "height": 16
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="RCCService" type="CMakeApplication" factoryName="Application">
+    <option name="TARGET_NAME" value="RCCService" />
+    <option name="PROFILE_NAME" value="clion-rcc-debug" />
+    <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/cmake-build-rcc/RCCService/Debug" />
+    <option name="APP_OPTIONS" value="" />
+    <method v="2" />
+  </configuration>
+</component>

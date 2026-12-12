@@ -1,0 +1,199 @@
+{
+  "version": 1,
+  "name": "PropertiesPanel",
+  "vars": {
+    "panelBackground": "#F0F0F0",
+    "borderColor": "#ABABAB",
+    "altRowBackground": "#F7F7F7",
+    "sectionBackground": "#D0D0D0",
+    "readOnlyColor": "#808080",
+    "rowHeight": 18,
+    "keyWidth": 144,
+    "bodyFont": { "family": "Segoe UI", "pixelSize": 12, "weight": 400, "italic": false, "bold": false },
+    "sectionFont": { "family": "Segoe UI", "pixelSize": 9, "weight": 700, "italic": false, "bold": true },
+    "objectFont": { "family": "Segoe UI", "pixelSize": 11, "weight": 400, "italic": false, "bold": false }
+  },
+  "root": {
+    "type": "Panel",
+    "id": "propertiesPanel",
+    "properties": {
+      "background": "$panelBackground",
+      "boxLayout": { "orientation": "vertical", "spacing": 0, "margins": [0, 0, 0, 0] }
+    },
+    "children": [
+      {
+        "type": "Panel",
+        "id": "propertiesBody",
+        "properties": {
+          "background": "#FFFFFF",
+          "borderColor": "$borderColor",
+          "boxLayout": { "orientation": "vertical", "spacing": 1, "margins": [4, 4, 4, 4] },
+          "layoutItem": { "weight": 1, "align": "stretch" }
+        },
+        "children": [
+          { "type": "Label", "id": "propObjectHeader", "properties": { "text": "(no selection)", "font": "$objectFont", "foreground": "#000000", "textAlign": "left", "height": 20, "layoutItem": { "align": "stretch" } } },
+          {
+            "type": "Panel",
+            "id": "sectionDataHeader",
+            "properties": { "height": "$rowHeight", "background": "$sectionBackground", "boxLayout": { "orientation": "horizontal", "spacing": 0, "margins": [4, 0, 4, 0] } },
+            "children": [
+              { "type": "Label", "id": "sectionDataTitle", "properties": { "text": "▼ Data", "font": "$sectionFont", "foreground": "#000000", "textAlign": "left", "layoutItem": { "weight": 1, "align": "stretch" } } }
+            ]
+          },
+          {
+            "type": "Panel",
+            "id": "rowClassName",
+            "properties": { "height": "$rowHeight", "background": "$altRowBackground", "boxLayout": { "orientation": "horizontal", "spacing": 4, "margins": [0, 0, 0, 0] } },
+            "children": [
+              { "type": "Label", "id": "propClassNameKey", "properties": { "text": "ClassName", "font": "$bodyFont", "foreground": "$readOnlyColor", "textAlign": "left", "width": "$keyWidth" } },
+              { "type": "Label", "id": "propClassNameValue", "properties": { "text": "(no selection)", "font": "$bodyFont", "foreground": "$readOnlyColor", "textAlign": "left", "layoutItem": { "weight": 1, "align": "stretch" } } }
+            ]
+          },
+          {
+            "type": "Panel",
+            "id": "rowCurrentCamera",
+            "properties": { "height": "$rowHeight", "boxLayout": { "orientation": "horizontal", "spacing": 4, "margins": [0, 0, 0, 0] } },
+            "children": [
+              { "type": "Label", "id": "propCurrentCameraKey", "properties": { "text": "CurrentCamera", "font": "$bodyFont", "foreground": "$readOnlyColor", "textAlign": "left", "width": "$keyWidth" } },
+              { "type": "Label", "id": "propCurrentCameraValue", "properties": { "text": "(no selection)", "font": "$bodyFont", "foreground": "$readOnlyColor", "textAlign": "left", "layoutItem": { "weight": 1, "align": "stretch" } } }
+            ]
+          },
+          {
+            "type": "Panel",
+            "id": "rowDistributedGameTime",
+            "properties": { "height": "$rowHeight", "background": "$altRowBackground", "boxLayout": { "orientation": "horizontal", "spacing": 4, "margins": [0, 0, 0, 0] } },
+            "children": [
+              { "type": "Label", "id": "propDistributedGameTimeKey", "properties": { "text": "DistributedGameTime", "font": "$bodyFont", "foreground": "#000000", "textAlign": "left", "width": "$keyWidth" } },
+              { "type": "Label", "id": "propDistributedGameTimeValue", "properties": { "text": "(no selection)", "font": "$bodyFont", "foreground": "#000000", "textAlign": "left", "layoutItem": { "weight": 1, "align": "stretch" } } }
+            ]
+          },
+          {
+            "type": "Panel",
+            "id": "rowName",
+            "properties": { "height": "$rowHeight", "boxLayout": { "orientation": "horizontal", "spacing": 4, "margins": [0, 0, 0, 0] } },
+            "children": [
+              { "type": "Label", "id": "propNameKey", "properties": { "text": "Name", "font": "$bodyFont", "foreground": "#000000", "textAlign": "left", "width": "$keyWidth" } },
+              { "type": "Label", "id": "propNameValue", "properties": { "visible": false, "text": "(no selection)", "font": "$bodyFont", "foreground": "#000000", "textAlign": "left", "layoutItem": { "weight": 1, "align": "stretch" } } }
+            ]
+          },
+          {
+            "type": "Panel",
+            "id": "rowParent",
+            "properties": { "height": "$rowHeight", "background": "$altRowBackground", "boxLayout": { "orientation": "horizontal", "spacing": 4, "margins": [0, 0, 0, 0] } },
+            "children": [
+              { "type": "Label", "id": "propParentKey", "properties": { "text": "Parent", "font": "$bodyFont", "foreground": "$readOnlyColor", "textAlign": "left", "width": "$keyWidth" } },
+              { "type": "Label", "id": "propParentValue", "properties": { "text": "(no selection)", "font": "$bodyFont", "foreground": "$readOnlyColor", "textAlign": "left", "layoutItem": { "weight": 1, "align": "stretch" } } }
+            ]
+          },
+          {
+            "type": "Panel",
+            "id": "rowPrimaryPart",
+            "properties": { "height": "$rowHeight", "boxLayout": { "orientation": "horizontal", "spacing": 4, "margins": [0, 0, 0, 0] } },
+            "children": [
+              { "type": "Label", "id": "propPrimaryPartKey", "properties": { "text": "PrimaryPart", "font": "$bodyFont", "foreground": "$readOnlyColor", "textAlign": "left", "width": "$keyWidth" } },
+              { "type": "Label", "id": "propPrimaryPartValue", "properties": { "text": "(no selection)", "font": "$bodyFont", "foreground": "$readOnlyColor", "textAlign": "left", "layoutItem": { "weight": 1, "align": "stretch" } } }
+            ]
+          },
+          {
+            "type": "Panel",
+            "id": "rowSize",
+            "properties": { "height": "$rowHeight", "boxLayout": { "orientation": "horizontal", "spacing": 4, "margins": [0, 0, 0, 0] } },
+            "children": [
+              { "type": "Label", "id": "propSizeKey", "properties": { "text": "Size", "font": "$bodyFont", "foreground": "#000000", "textAlign": "left", "width": "$keyWidth" } },
+              { "type": "Label", "id": "propSizeValue", "properties": { "visible": false, "text": "(no selection)", "font": "$bodyFont", "foreground": "#000000", "textAlign": "left", "layoutItem": { "weight": 1, "align": "stretch" } } }
+            ]
+          },
+          {
+            "type": "Panel",
+            "id": "rowColor",
+            "properties": { "height": "$rowHeight", "background": "$altRowBackground", "boxLayout": { "orientation": "horizontal", "spacing": 4, "margins": [0, 0, 0, 0] } },
+            "children": [
+              { "type": "Label", "id": "propColorKey", "properties": { "text": "Color", "font": "$bodyFont", "foreground": "#000000", "textAlign": "left", "width": "$keyWidth" } },
+              { "type": "Label", "id": "propColorValue", "properties": { "visible": false, "text": "(no selection)", "font": "$bodyFont", "foreground": "#000000", "textAlign": "left", "layoutItem": { "weight": 1, "align": "stretch" } } }
+            ]
+          },
+          {
+            "type": "Panel",
+            "id": "rowPosition",
+            "properties": { "height": "$rowHeight", "boxLayout": { "orientation": "horizontal", "spacing": 4, "margins": [0, 0, 0, 0] } },
+            "children": [
+              { "type": "Label", "id": "propPositionKey", "properties": { "text": "Position", "font": "$bodyFont", "foreground": "#000000", "textAlign": "left", "width": "$keyWidth" } },
+              { "type": "Label", "id": "propPositionValue", "properties": { "visible": false, "text": "(no selection)", "font": "$bodyFont", "foreground": "#000000", "textAlign": "left", "layoutItem": { "weight": 1, "align": "stretch" } } }
+            ]
+          },
+          {
+            "type": "Panel",
+            "id": "sectionBehaviorHeader",
+            "properties": { "height": "$rowHeight", "background": "$sectionBackground", "boxLayout": { "orientation": "horizontal", "spacing": 0, "margins": [4, 0, 4, 0] } },
+            "children": [
+              { "type": "Label", "id": "sectionBehaviorTitle", "properties": { "text": "▼ Behavior", "font": "$sectionFont", "foreground": "#000000", "textAlign": "left", "layoutItem": { "weight": 1, "align": "stretch" } } }
+            ]
+          },
+          {
+            "type": "Panel",
+            "id": "rowAllowThirdPartySales",
+            "properties": { "height": "$rowHeight", "background": "$altRowBackground", "boxLayout": { "orientation": "horizontal", "spacing": 4, "margins": [0, 0, 0, 0] } },
+            "children": [
+              { "type": "Label", "id": "propAllowThirdPartySalesKey", "properties": { "text": "AllowThirdPartySales", "font": "$bodyFont", "foreground": "#000000", "textAlign": "left", "width": "$keyWidth" } },
+              { "type": "Label", "id": "propAllowThirdPartySalesValue", "properties": { "visible": false, "text": "(no selection)", "font": "$bodyFont", "foreground": "#000000", "textAlign": "left", "layoutItem": { "weight": 1, "align": "stretch" } } }
+            ]
+          },
+          {
+            "type": "Panel",
+            "id": "rowArchivable",
+            "properties": { "height": "$rowHeight", "boxLayout": { "orientation": "horizontal", "spacing": 4, "margins": [0, 0, 0, 0] } },
+            "children": [
+              { "type": "Label", "id": "propArchivableKey", "properties": { "text": "Archivable", "font": "$bodyFont", "foreground": "#000000", "textAlign": "left", "width": "$keyWidth" } },
+              { "type": "Label", "id": "propArchivableValue", "properties": { "visible": false, "text": "(no selection)", "font": "$bodyFont", "foreground": "#000000", "textAlign": "left", "layoutItem": { "weight": 1, "align": "stretch" } } }
+            ]
+          },
+          {
+            "type": "Panel",
+            "id": "rowFallenPartsDestroyHeight",
+            "properties": { "height": "$rowHeight", "background": "$altRowBackground", "boxLayout": { "orientation": "horizontal", "spacing": 4, "margins": [0, 0, 0, 0] } },
+            "children": [
+              { "type": "Label", "id": "propFallenPartsDestroyHeightKey", "properties": { "text": "FallenPartsDestroyHeight", "font": "$bodyFont", "foreground": "#000000", "textAlign": "left", "width": "$keyWidth" } },
+              { "type": "Label", "id": "propFallenPartsDestroyHeightValue", "properties": { "visible": false, "text": "(no selection)", "font": "$bodyFont", "foreground": "#000000", "textAlign": "left", "layoutItem": { "weight": 1, "align": "stretch" } } }
+            ]
+          },
+          {
+            "type": "Panel",
+            "id": "rowFilteringEnabled",
+            "properties": { "height": "$rowHeight", "boxLayout": { "orientation": "horizontal", "spacing": 4, "margins": [0, 0, 0, 0] } },
+            "children": [
+              { "type": "Label", "id": "propFilteringEnabledKey", "properties": { "text": "FilteringEnabled", "font": "$bodyFont", "foreground": "#000000", "textAlign": "left", "width": "$keyWidth" } },
+              { "type": "Label", "id": "propFilteringEnabledValue", "properties": { "visible": false, "text": "(no selection)", "font": "$bodyFont", "foreground": "#000000", "textAlign": "left", "layoutItem": { "weight": 1, "align": "stretch" } } }
+            ]
+          },
+          {
+            "type": "Panel",
+            "id": "rowStreamingEnabled",
+            "properties": { "height": "$rowHeight", "background": "$altRowBackground", "boxLayout": { "orientation": "horizontal", "spacing": 4, "margins": [0, 0, 0, 0] } },
+            "children": [
+              { "type": "Label", "id": "propStreamingEnabledKey", "properties": { "text": "StreamingEnabled", "font": "$bodyFont", "foreground": "#000000", "textAlign": "left", "width": "$keyWidth" } },
+              { "type": "Label", "id": "propStreamingEnabledValue", "properties": { "visible": false, "text": "(no selection)", "font": "$bodyFont", "foreground": "#000000", "textAlign": "left", "layoutItem": { "weight": 1, "align": "stretch" } } }
+            ]
+          },
+          {
+            "type": "Panel",
+            "id": "rowTerrain",
+            "properties": { "height": "$rowHeight", "boxLayout": { "orientation": "horizontal", "spacing": 4, "margins": [0, 0, 0, 0] } },
+            "children": [
+              { "type": "Label", "id": "propTerrainKey", "properties": { "text": "Terrain", "font": "$bodyFont", "foreground": "$readOnlyColor", "textAlign": "left", "width": "$keyWidth" } },
+              { "type": "Label", "id": "propTerrainValue", "properties": { "text": "(no selection)", "font": "$bodyFont", "foreground": "$readOnlyColor", "textAlign": "left", "layoutItem": { "weight": 1, "align": "stretch" } } }
+            ]
+          },
+          {
+            "type": "Panel",
+            "id": "rowAnchored",
+            "properties": { "height": "$rowHeight", "background": "$altRowBackground", "boxLayout": { "orientation": "horizontal", "spacing": 4, "margins": [0, 0, 0, 0] } },
+            "children": [
+              { "type": "Label", "id": "propAnchoredKey", "properties": { "text": "Anchored", "font": "$bodyFont", "foreground": "#000000", "textAlign": "left", "width": "$keyWidth" } },
+              { "type": "Label", "id": "propAnchoredValue", "properties": { "visible": false, "text": "(no selection)", "font": "$bodyFont", "foreground": "#000000", "textAlign": "left", "layoutItem": { "weight": 1, "align": "stretch" } } }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

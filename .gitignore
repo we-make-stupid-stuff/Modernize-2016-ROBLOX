@@ -1,0 +1,46 @@
+# --- Playground / debug twin: local-only, never committed (folder-architecture.md 4.3) ---
+/2016 Roblox (AI Playground version)/
+
+# --- Build output (per-app trees, folder-architecture.md 2.9) ---
+/build/
+dist/
+install/
+package/
+
+# --- CMake / IDE generated (in build trees, belt-and-braces) ---
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+compile_commands.json
+.vs/
+*.user
+*.suo
+*.sln.docstates
+
+# --- Generated sources (build products, folder-architecture.md 3.5) ---
+**/generated/
+*.pack
+LuaGenCS.inl
+moc_*.cpp
+ui_*.h
+qrc_*.cpp
+
+# --- Local-only proprietary deps (folder-architecture.md 2.6 FMOD row) ---
+/third_party/fmod/local/*
+!/third_party/fmod/local/README.md
+!/third_party/fmod/local/.gitkeep
+
+# --- Scratch / probes / logs (D14 discipline, new home) ---
+/build/_local/
+*.log
+__pycache__/
+
+# --- OS/editor noise ---
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+
+# CLion build trees
+cmake-build-*/
+

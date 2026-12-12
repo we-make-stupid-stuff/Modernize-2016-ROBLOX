@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "name": "ExplorerPanel",
+  "vars": {
+    "panelMinWidth": 230,
+    "panelMinHeight": 300,
+    "panelBackground": "#FFFFFF",
+    "borderColor": "#ABABAB",
+    "spacing": 4,
+    "bodyFont": { "family": "Segoe UI", "pixelSize": 14, "weight": 400, "italic": false, "bold": false }
+  },
+  "root": {
+    "type": "Panel",
+    "id": "explorerPanel",
+    "properties": {
+      "minWidth": "$panelMinWidth",
+      "minHeight": "$panelMinHeight",
+      "background": "$panelBackground",
+      "boxLayout": { "orientation": "vertical", "spacing": "$spacing", "margins": [0, 0, 0, 0] }
+    },
+    "children": [
+      {
+        "type": "TreeView",
+        "id": "explorerTree",
+        "properties": {
+          "font": "$bodyFont",
+          "background": "#FFFFFF",
+          "foreground": "#000000",
+          "borderColor": "$borderColor",
+          "items": [],
+          "value": -1,
+          "layoutItem": { "weight": 1, "align": "stretch" }
+        }
+      }
+    ]
+  }
+}
